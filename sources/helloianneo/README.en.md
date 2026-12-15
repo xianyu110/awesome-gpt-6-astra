@@ -88,11 +88,22 @@ Featured cases are not repeated. Combined total is about 55 entries.
 
 This is a collection of work you can click back to, not a how-to. Duration and cost claims are the authors' own. Catalog text is [CC0 1.0](LICENSE). Original works stay with their authors. See [NOTICE.md](NOTICE.md) and [CONTRIBUTING.md](CONTRIBUTING.md). Not affiliated with OpenAI.
 
-## Author
+## About the author
 
-**Ian**, product designer. I write about design, taste, and making products.
+**Ian (伊恩)** — Product designer / AI builder
 
-- [Indie Builders](https://ianneo.xyz/ib)
-- [Ian Daily](https://iandaily.xyz)
-- [Ian's Inspiration](https://topinspo.design)
-- [X](https://x.com/ianneo_ai)
+10k+ GitHub stars, 10k+ Dribbble followers. I use AI to make fun things and explore AI + freedom.
+
+- Website: [ianneo.xyz](https://ianneo.xyz)
+- X/Twitter: [@ianneo_ai](https://x.com/ianneo_ai)
+- GitHub: [helloianneo](https://github.com/helloianneo)
+- Design Engineer Notes course: [denotes.dev](https://denotes.dev)
+- Indie Builders community: [ianneo.xyz/ib](https://ianneo.xyz/ib)
+
+To chat or collaborate, add me on WeChat and say what you're reaching out about:
+
+<p>
+  <img src="assets/ian-wechat-qr.jpg" alt="Ian's WeChat QR code" width="120">
+</p>
+
+If you can't scan, search for WeChat ID `ianneoxyz`.

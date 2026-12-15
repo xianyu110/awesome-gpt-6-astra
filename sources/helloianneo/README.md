@@ -212,9 +212,20 @@ Computer Use 在 Canva 里实操组装画像。
 
 ## 关于作者
 
-**Ian（伊恩）**，产品设计师。分享设计、审美和产品商业化。
+**Ian (伊恩)** — 产品设计师 / AI Builder
 
-- [Indie Builders](https://ianneo.xyz/ib)
-- [伊恩日刊](https://iandaily.xyz)
-- [Ian's Inspiration](https://topinspo.design)
-- [X](https://x.com/ianneo_ai)
+GitHub 万星、Dribbble 万粉，用 AI 做好玩的东西，探索 AI + 自由。
+
+- 个站：[ianneo.xyz](https://ianneo.xyz)
+- X/Twitter：[@ianneo_ai](https://x.com/ianneo_ai)
+- GitHub：[helloianneo](https://github.com/helloianneo)
+- Design Engineer Notes 课程：[denotes.dev](https://denotes.dev)
+- Indie Builders 社群：[ianneo.xyz/ib](https://ianneo.xyz/ib)
+
+交流合作加我微信，备注来意：
+
+<p>
+  <img src="assets/ian-wechat-qr.jpg" alt="Ian 微信二维码" width="120">
+</p>
+
+扫不了就搜微信号 `ianneoxyz`。

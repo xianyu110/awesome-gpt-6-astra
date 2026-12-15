@@ -36,12 +36,12 @@ GPT-6 Astra 于 2026-09-03 发布，9 月 4–5 日向 Plus / Pro / 企业用户
 上游 README 的自动同步快照见 [`UPSTREAM.md`](UPSTREAM.md)；GitHub Actions 每天自动检查，也支持在 Actions 页面手动运行。
 
 <!-- BEGIN AUTO-SYNC STATUS -->
-最后同步：`2026-12-13T15:57:24+00:00`
+最后同步：`2026-12-15T21:38:42+00:00`
 
 | 仓库 | 最新提交 | 本次是否变化 |
 | --- | --- | --- |
-| `MartinDelophy/awesome-gpt-6-astra` | `2a8175d7631b` | 是 |
-| `helloianneo/awesome-gpt6-astra` | `82966ac27387` | 否 |
+| `MartinDelophy/awesome-gpt-6-astra` | `9f8c0520bb4c` | 是 |
+| `helloianneo/awesome-gpt6-astra` | `5ee74164e804` | 是 |
 | `archorfight/awesome-gpt-6-astra` | `7d942c390be2` | 否 |
 | `zender555/awesome-gpt6` | `未知` | 否 |
 <!-- END AUTO-SYNC STATUS -->
@@ -647,7 +647,7 @@ archorfight 清单记录的 headline numbers：OSWorld 2.0 72.6%、FrontierMath 
 
 ## 自动同步上游内容
 
-> 以下内容由 GitHub Actions 自动同步，最后生成于 `2026-12-13T15:57:24+00:00`。人工精选区保持不变。
+> 以下内容由 GitHub Actions 自动同步，最后生成于 `2026-12-15T21:38:42+00:00`。人工精选区保持不变。
 
 <!-- BEGIN AUTO-SYNC CONTENT -->
 
@@ -659,7 +659,7 @@ archorfight 清单记录的 headline numbers：OSWorld 2.0 72.6%、FrontierMath 
 
 # Awesome GPT-6 Astra
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md) [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-Community-f0b73f?style=flat-square)](https://linux.do/) [![Cases: 185](https://img.shields.io/badge/Cases-185-58a6ff?style=flat-square)](https://martindelophy.github.io/awesome-gpt-6-astra/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md) [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-Community-f0b73f?style=flat-square)](https://linux.do/) [![Cases: 186](https://img.shields.io/badge/Cases-186-58a6ff?style=flat-square)](https://martindelophy.github.io/awesome-gpt-6-astra/)
 
 **A collection of interesting games made with GPT-6 Astra.**
 
@@ -675,7 +675,7 @@ Playful ideas, games you can try, and development stories that inspire the next 
 
 ## Start here
 
-Explore **185 games and interactive projects**: Three Kingdoms territory strategy, wooden interlocking and sliding puzzles, soft-body fruit merging, procedural city-building 2048, one-tap flight, magic-carpet combat, a five-stage bullet-hell shooter, island power-grid tower defense, wilderness survival, underwater fishing, sushi-restaurant management and island farming, Bay Circuit kart racing, coastal cycling with a pelican, tabletop toys turned into 3D games, 3D home decoration, an eighteen-scene 3D art gallery, and Orbital Garden. Click a title to play directly in your browser.
+Explore **186 games and interactive projects**: Three Kingdoms territory strategy, wooden interlocking and sliding puzzles, soft-body fruit merging, procedural city-building 2048, one-tap flight, magic-carpet combat, a five-stage bullet-hell shooter, island power-grid tower defense, wilderness survival, underwater fishing, sushi-restaurant management and island farming, Bay Circuit kart racing, coastal cycling with a pelican, tabletop toys turned into 3D games, 3D home decoration, an eighteen-scene 3D art gallery, and Orbital Garden. Click a title to play directly in your browser.
 
 Catalog updated: **2026-12-13**. Model attribution is based on creator or submitter statements; unconfirmed details are marked in individual entries. This date records catalog maintenance, not a new play-test of every game.
 
@@ -1112,6 +1112,13 @@ Shooters, fighters, survival games, rhythm games, and anything that invites one 
   - Resources: [Source and setup](https://github.com/Ryan-fm/clockout-unseen) · [Selected prompts](https://github.com/Ryan-fm/clockout-unseen/blob/main/docs/DEVELOPMENT.md) · Built with: React, Vite, Canvas 2D and Web Audio.
   - Source update: [V2 notes](https://github.com/Ryan-fm/clockout-unseen/blob/main/docs/V2%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E.md) — Three distinct 3000 × 2000 maps, randomized patrol navigation, Normal / Extreme / Hell modes, a following camera and minimap; Hell uses two floors per stage with six patrol staff per floor. V2 is available in source only; the linked Toy demo and preview below remain V1 pending deployment.
   - Preview: ![Published three-level version, captured 2026-09-22: the player behind office desks, yellow patrol sight cones, a folder pickup and the elevator exit.](https://raw.githubusercontent.com/Ryan-fm/clockout-unseen/main/docs/gameplay.jpg)
+
+- **[Crypto Tycoon: The Legend of Sun Ge](https://sunge.win/)** — Race to harvest ripe leeks in 60 seconds or unlock new maps through career stages in this crypto satire.
+  - Creator: [sunge.win](https://sunge.win/)
+  - Platform: Browser, no login or installation required.
+  - GPT-6 Astra: [Issue #154](https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/154) — The creator reports using GPT-6 Astra throughout production.
+  - Resources: [Screenshot source](assets/screenshots/sunge/SOURCE.md)
+  - Preview: ![Harvesting stage and game controls in The Legend of Sun Ge](assets/screenshots/sunge/gameplay.jpg)
 
 ### Puzzles & brain games
 
@@ -1939,7 +1946,7 @@ Original curated text and artwork in this repository are dedicated to the public
 
 # Awesome GPT-6 Astra
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md) [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-Community-f0b73f?style=flat-square)](https://linux.do/) [![Cases: 185](https://img.shields.io/badge/Cases-185-58a6ff?style=flat-square)](https://martindelophy.github.io/awesome-gpt-6-astra/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md) [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-Community-f0b73f?style=flat-square)](https://linux.do/) [![Cases: 186](https://img.shields.io/badge/Cases-186-58a6ff?style=flat-square)](https://martindelophy.github.io/awesome-gpt-6-astra/)
 
 **收集用 GPT-6 Astra 制作的有趣游戏。**
 
@@ -1955,7 +1962,7 @@ Original curated text and artwork in this repository are dedicated to the public
 
 ## 从这里开始
 
-目前收录 **185 个游戏与互动作品**：三国领土策略、木锁拆解与华容道、半流体水果合成、程序化城市建造 2048、单键飞行、魔毯战斗、五关弹幕射击、海岛电网塔防、荒野生存、水下捕鱼、寿司店经营与海岛种植、海湾卡丁车竞速、鹈鹕海岸骑行、桌面玩具的 3D 改编、3D 家居装修、18 景三维探索画馆，以及轨道花园。点击作品名称即可直接进入在线游戏。
+目前收录 **186 个游戏与互动作品**：三国领土策略、木锁拆解与华容道、半流体水果合成、程序化城市建造 2048、单键飞行、魔毯战斗、五关弹幕射击、海岛电网塔防、荒野生存、水下捕鱼、寿司店经营与海岛种植、海湾卡丁车竞速、鹈鹕海岸骑行、桌面玩具的 3D 改编、3D 家居装修、18 景三维探索画馆，以及轨道花园。点击作品名称即可直接进入在线游戏。
 
 目录更新：**2026-12-13**。模型使用信息依据作者或投稿者的说明，未确认内容在具体条目中标注。此日期表示目录维护时间，不代表当天重新试玩了所有游戏。
 
@@ -2392,6 +2399,13 @@ Original curated text and artwork in this repository are dedicated to the public
   - 开发资料：[源码与运行说明](https://github.com/Ryan-fm/clockout-unseen) · [需求提示词摘录](https://github.com/Ryan-fm/clockout-unseen/blob/main/docs/DEVELOPMENT.md) · 技术：React、Vite、Canvas 2D、Web Audio。
   - 源码更新：[V2 更新说明](https://github.com/Ryan-fm/clockout-unseen/blob/main/docs/V2%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E.md) — 三张独立的 3000 × 2000 地图、随机导航巡逻、普通 / 变态 / 地狱模式、跟随镜头与小地图；地狱模式每关两层，每层六名巡查。V2 当前仅更新源码，尚待部署；名称链接和下方截图仍对应线上 V1。
   - 预览：![2026-09-22 截取的三关正式版：玩家躲在办公桌后，主管黄色巡逻视野、文件夹拾取点与电梯出口清晰可见。](https://raw.githubusercontent.com/Ryan-fm/clockout-unseen/main/docs/gameplay.jpg)
+
+- **[币圈大亨：孙割传奇](https://sunge.win/)** — 在这款币圈讽刺游戏里，赶在 60 秒倒计时结束前尽量多收割成熟的韭菜，或在生涯模式中逐关解锁新地图。
+  - 作者：[sunge.win](https://sunge.win/)
+  - 平台：浏览器，无需登录或安装。
+  - GPT-6 Astra：[Issue #154](https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/154) — 据作者介绍，GPT-6 Astra 全程参与制作。
+  - 开发资料：[截图来源](assets/screenshots/sunge/SOURCE.md)
+  - 预览：![孙割传奇的收割关卡与游戏界面](assets/screenshots/sunge/gameplay.jpg)
 
 ### 解谜与益智
 
@@ -3427,12 +3441,23 @@ Computer Use 在 Canva 里实操组装画像。
 
 ## 关于作者
 
-**Ian（伊恩）**，产品设计师。分享设计、审美和产品商业化。
+**Ian (伊恩)** — 产品设计师 / AI Builder
 
-- [Indie Builders](https://ianneo.xyz/ib)
-- [伊恩日刊](https://iandaily.xyz)
-- [Ian's Inspiration](https://topinspo.design)
-- [X](https://x.com/ianneo_ai)
+GitHub 万星、Dribbble 万粉，用 AI 做好玩的东西，探索 AI + 自由。
+
+- 个站：[ianneo.xyz](https://ianneo.xyz)
+- X/Twitter：[@ianneo_ai](https://x.com/ianneo_ai)
+- GitHub：[helloianneo](https://github.com/helloianneo)
+- Design Engineer Notes 课程：[denotes.dev](https://denotes.dev)
+- Indie Builders 社群：[ianneo.xyz/ib](https://ianneo.xyz/ib)
+
+交流合作加我微信，备注来意：
+
+<p>
+  <img src="assets/ian-wechat-qr.jpg" alt="Ian 微信二维码" width="120">
+</p>
+
+扫不了就搜微信号 `ianneoxyz`。
 
 ### helloianneo/awesome-gpt6-astra / `README.en.md`
 
@@ -3526,14 +3551,25 @@ Featured cases are not repeated. Combined total is about 55 entries.
 
 This is a collection of work you can click back to, not a how-to. Duration and cost claims are the authors' own. Catalog text is [CC0 1.0](LICENSE). Original works stay with their authors. See [NOTICE.md](NOTICE.md) and [CONTRIBUTING.md](CONTRIBUTING.md). Not affiliated with OpenAI.
 
-## Author
+## About the author
 
-**Ian**, product designer. I write about design, taste, and making products.
+**Ian (伊恩)** — Product designer / AI builder
 
-- [Indie Builders](https://ianneo.xyz/ib)
-- [Ian Daily](https://iandaily.xyz)
-- [Ian's Inspiration](https://topinspo.design)
-- [X](https://x.com/ianneo_ai)
+10k+ GitHub stars, 10k+ Dribbble followers. I use AI to make fun things and explore AI + freedom.
+
+- Website: [ianneo.xyz](https://ianneo.xyz)
+- X/Twitter: [@ianneo_ai](https://x.com/ianneo_ai)
+- GitHub: [helloianneo](https://github.com/helloianneo)
+- Design Engineer Notes course: [denotes.dev](https://denotes.dev)
+- Indie Builders community: [ianneo.xyz/ib](https://ianneo.xyz/ib)
+
+To chat or collaborate, add me on WeChat and say what you're reaching out about:
+
+<p>
+  <img src="assets/ian-wechat-qr.jpg" alt="Ian's WeChat QR code" width="120">
+</p>
+
+If you can't scan, search for WeChat ID `ianneoxyz`.
 
 ### archorfight/awesome-gpt-6-astra / `README.md`
 
