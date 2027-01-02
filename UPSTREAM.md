@@ -1,6 +1,6 @@
 # 上游 README 快照
 
-> 自动生成于 `2026-12-26T08:37:54+00:00`。内容来自公开 GitHub 仓库，原始文件保存在 [`sources/`](sources/)。
+> 自动生成于 `2027-01-02T09:06:41+00:00`。内容来自公开 GitHub 仓库，原始文件保存在 [`sources/`](sources/)。
 
 ## MartinDelophy/awesome-gpt-6-astra
 
@@ -16,7 +16,7 @@
 
 # Awesome GPT-6 Astra
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md) [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-Community-f0b73f?style=flat-square)](https://linux.do/) [![Cases: 186](https://img.shields.io/badge/Cases-186-58a6ff?style=flat-square)](https://martindelophy.github.io/awesome-gpt-6-astra/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md) [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-Community-f0b73f?style=flat-square)](https://linux.do/) [![Cases: 192](https://img.shields.io/badge/Cases-192-58a6ff?style=flat-square)](https://martindelophy.github.io/awesome-gpt-6-astra/)
 
 **A collection of interesting games made with GPT-6 Astra.**
 
@@ -32,7 +32,7 @@ Playful ideas, games you can try, and development stories that inspire the next 
 
 ## Start here
 
-Explore **190 games and interactive projects**: Three Kingdoms territory strategy, wooden interlocking and sliding puzzles, soft-body fruit merging, procedural city-building 2048, one-tap flight, magic-carpet combat, a five-stage bullet-hell shooter, island power-grid tower defense, wilderness survival, underwater fishing, sushi-restaurant management and island farming, Bay Circuit kart racing, coastal cycling with a pelican, tabletop toys turned into 3D games, 3D home decoration, an eighteen-scene 3D art gallery, and Orbital Garden. Click a title to play directly in your browser.
+Explore **192 games and interactive projects**: Three Kingdoms territory strategy, wooden interlocking and sliding puzzles, soft-body fruit merging, procedural city-building 2048, one-tap flight, magic-carpet combat, a five-stage bullet-hell shooter, island power-grid tower defense, wilderness survival, underwater fishing, sushi-restaurant management and island farming, Bay Circuit kart racing, coastal cycling with a pelican, tabletop toys turned into 3D games, 3D home decoration, an eighteen-scene 3D art gallery, and Orbital Garden. Click a title to play directly in your browser.
 
 Catalog updated: **2026-12-26**. Model attribution is based on creator or submitter statements; unconfirmed details are marked in individual entries. This date records catalog maintenance, not a new play-test of every game.
 
@@ -56,6 +56,13 @@ This is a community-maintained list with no affiliation to OpenAI. Inclusion is 
 ### Action & arcade
 
 Shooters, fighters, survival games, rhythm games, and anything that invites one more round.
+
+- **[Bugs Be Munchin](https://www.mazenzwin.com/play)** — Cut through swarms of bugs with a sword in a first-person 3D cave battle, then face the Hive Queen.
+  - Creator: [Mazen Zwin](https://x.com/mazenzwin)
+  - Platform: Browser, no sign-in required.
+  - GPT-6 Astra: [Submission](https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/164) — Astra 6.3 wrote much of the gameplay code. The developer directed the design and tested the game.
+  - Resources: [Godot 4 source](https://github.com/Zwin-ux/bugs-be-munchin) · [Creator post](https://x.com/MazenZwin/status/2133804440381448566)
+  - Preview: ![First-person view of a player exploring a cave with a sword](https://raw.githubusercontent.com/Zwin-ux/bugs-be-munchin/main/media/gameplay.gif)
 
 - **[Mosswing](https://mosswing-quiet-flight.jack-514.chatgpt.site/)** — A 3D tap-to-flap game about flying through gaps and building your score.
   - Creator: [Ayi1337](https://github.com/Ayi1337)
@@ -1208,6 +1215,12 @@ Parkour, platform challenges, racing, and games built around movement and routes
 
 Unusual mechanics, online competition, and cooperative experiences.
 
+- **[双人点灯赛 / Lantern Race](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=duo)** — Race across matching ice rinks, sliding until a snowbank or the shore stops you. Light every lantern and stop first to win. Stopping on the same frame is a draw. After 45 seconds, the higher lantern count wins.
+  - Creator: [lihaopeng94-pixel](https://github.com/lihaopeng94-pixel)
+  - Platform: Desktop browser, two players sharing one keyboard (WASD and arrow keys). Free, no login, with an offline HTML download. Custom event and team names cost extra.
+  - GPT-6 Astra: [Creator statement](https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/163) — Codex GPT-6.3 Astra helped draw the ice and characters, design maps, implement controls and timing, and fix incorrect results when both players stopped on the same frame.
+  - Preview: ![Orange has lit two lanterns while Blue looks for the first](https://excel-serial-rows.lihaopeng94.chatgpt.site/duo-play.jpg) — Creator-supplied split-screen capture, 2027-01-01.
+
 - **[雪球大作战 / Snowball Arena](https://snowball-arena-workbuddy.epic-tetra-9787.chatgpt.site/)** — In this 3D elimination game, steer a sled across collapsing hexagonal ice floes, grow snowballs while moving and release them to knock rivals into the sea; larger snowballs hit harder but make turning slower.
   - Creator: [BPCKeeeeeepOn](https://github.com/BPCKeeeeeepOn)
   - Platform: WebGL browser; free, no login. Desktop solo practice with bots checked; mouse or WASD and Space controls. The creator reports mobile touch controls and online play via a shared room code; mobile and cross-device multiplayer were not tested.
@@ -1339,7 +1352,7 @@ Original curated text and artwork in this repository are dedicated to the public
 
 # Awesome GPT-6 Astra
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md) [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-Community-f0b73f?style=flat-square)](https://linux.do/) [![Cases: 186](https://img.shields.io/badge/Cases-186-58a6ff?style=flat-square)](https://martindelophy.github.io/awesome-gpt-6-astra/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md) [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-Community-f0b73f?style=flat-square)](https://linux.do/) [![Cases: 192](https://img.shields.io/badge/Cases-192-58a6ff?style=flat-square)](https://martindelophy.github.io/awesome-gpt-6-astra/)
 
 **收集用 GPT-6 Astra 制作的有趣游戏。**
 
@@ -1355,7 +1368,7 @@ Original curated text and artwork in this repository are dedicated to the public
 
 ## 从这里开始
 
-目前收录 **190 个游戏与互动作品**：三国领土策略、木锁拆解与华容道、半流体水果合成、程序化城市建造 2048、单键飞行、魔毯战斗、五关弹幕射击、海岛电网塔防、荒野生存、水下捕鱼、寿司店经营与海岛种植、海湾卡丁车竞速、鹈鹕海岸骑行、桌面玩具的 3D 改编、3D 家居装修、18 景三维探索画馆，以及轨道花园。点击作品名称即可直接进入在线游戏。
+目前收录 **192 个游戏与互动作品**：三国领土策略、木锁拆解与华容道、半流体水果合成、程序化城市建造 2048、单键飞行、魔毯战斗、五关弹幕射击、海岛电网塔防、荒野生存、水下捕鱼、寿司店经营与海岛种植、海湾卡丁车竞速、鹈鹕海岸骑行、桌面玩具的 3D 改编、3D 家居装修、18 景三维探索画馆，以及轨道花园。点击作品名称即可直接进入在线游戏。
 
 目录更新：**2026-12-26**。模型使用信息依据作者或投稿者的说明，未确认内容在具体条目中标注。此日期表示目录维护时间，不代表当天重新试玩了所有游戏。
 
@@ -1379,6 +1392,13 @@ Original curated text and artwork in this repository are dedicated to the public
 ### 动作与街机
 
 射击、格斗、生存、节奏，以及追求“再来一局”的作品。
+
+- **[Bugs Be Munchin](https://www.mazenzwin.com/play)** — 在昏暗的 3D 洞穴中以第一人称视角挥剑杀出虫群，挑战虫后。
+  - 作者：[Mazen Zwin](https://x.com/mazenzwin)
+  - 平台：浏览器，免登录。
+  - GPT-6 Astra：[投稿说明](https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/164) — Astra 6.3 编写了大部分玩法代码，开发者负责设计和测试。
+  - 资源：[Godot 4 源码](https://github.com/Zwin-ux/bugs-be-munchin) · [作者帖文](https://x.com/MazenZwin/status/2133804440381448566)
+  - 预览：![第一人称视角下，玩家持剑探索洞穴](https://raw.githubusercontent.com/Zwin-ux/bugs-be-munchin/main/media/gameplay.gif)
 
 - **[Mosswing](https://mosswing-quiet-flight.jack-514.chatgpt.site/)** — 3D 单键飞行，控制小翼穿越障碍间隙得分。
   - 作者：[Ayi1337](https://github.com/Ayi1337)
@@ -2530,6 +2550,12 @@ Original curated text and artwork in this repository are dedicated to the public
 ### 实验玩法与多人游戏
 
 难以归类的新玩法、联机对战与合作体验。
+
+- **[双人点灯赛 / Lantern Race](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=duo)** — 两人在相同的冰面地图上滑行，碰到雪堆或岸边才会停下。点亮全部灯笼后先停下者获胜，同帧停下算平局。45 秒到时仍未分胜负，就比亮灯数。
+  - 作者：[lihaopeng94-pixel](https://github.com/lihaopeng94-pixel)
+  - 平台：桌面浏览器，双人同屏共用键盘（WASD 和方向键）。免费、免登录，可下载离线 HTML。活动名和队名定制另收费。
+  - GPT-6 Astra：[作者说明](https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/163) — 用 Codex GPT-6.3 Astra 辅助绘制冰面和角色、设计地图、编写控制与计时逻辑，并修复同时滑停时的胜负误判。
+  - 预览：![橙队已点亮两盏灯笼，蓝队正在寻找第一盏](https://excel-serial-rows.lihaopeng94.chatgpt.site/duo-play.jpg) — 作者提供的双人同屏截图，2027-01-01。
 
 - **[雪球大作战 / Snowball Arena](https://snowball-arena-workbuddy.epic-tetra-9787.chatgpt.site/)** — 浮冰淘汰游戏：在会逐层崩塌的六角浮冰上驾驶雪橇，边滑行边滚大雪球，松手发射把对手撞进海里；雪球越大击退越强，转弯也越难，最后留在冰面上的玩家获胜。
   - 作者：[BPCKeeeeeepOn](https://github.com/BPCKeeeeeepOn)
